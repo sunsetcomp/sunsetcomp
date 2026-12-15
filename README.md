@@ -10,6 +10,7 @@
 **Independent developer • Windows tools • Launchers • Performance utilities**
 
 [![LarpX](https://img.shields.io/badge/Project-LarpX-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sunsetcomp/LarpX)
+[![Downloads](https://img.shields.io/github/downloads/sunsetcomp/LarpX/total?style=for-the-badge&logo=github&logoColor=white&label=Downloads&color=2EA44F)](https://github.com/sunsetcomp/LarpX/releases)
 [![Website](https://img.shields.io/badge/Website-Dark_Project-FF5F87?style=for-the-badge&logo=google-chrome&logoColor=white)](https://darkprojectio.github.io/dark/)
 [![Location](https://img.shields.io/badge/Location-Paris-2EA44F?style=for-the-badge&logo=proton&logoColor=white)](#)
 
