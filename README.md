@@ -102,6 +102,7 @@ Windows desktop tools      Rust • Tauri 2 • WebView2
 <div align="center">
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-%D0%9A%D0%90%D0%9D%D0%90%D0%9B-06b6d4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0e7490)](https://t.me/larpxcommunity)
+[![💬 ОБСУЖДЕНИЯ](https://img.shields.io/badge/%D0%9E%D0%91%D0%A1%D0%A3%D0%96%D0%94%D0%95%D0%9D%D0%98%D0%AF-%D0%A1%D0%9E%D0%9E%D0%91%D0%A9%D0%95%D0%A1%D0%A2%D0%92%D0%9E-fb7185?style=for-the-badge&logo=githubdiscussions&logoColor=white&labelColor=9f1239)](https://github.com/sunsetcomp/LarpX/discussions)
 [![GitHub](https://img.shields.io/badge/GitHub-sunsetcomp-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sunsetcomp)
 [![Статистика](https://img.shields.io/badge/%D0%A1%D0%A2%D0%90%D0%A2%D0%98%D0%A1%D0%A2%D0%98%D0%9A%D0%90-%D0%A0%D0%95%D0%9F%D0%9E%D0%97%D0%98%D0%A2%D0%9E%D0%A0%D0%98%D0%AF-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490)](https://sunsetcomp.github.io/LarpX/)
 
