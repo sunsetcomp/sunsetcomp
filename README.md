@@ -12,29 +12,29 @@
   <img src="https://img.shields.io/badge/LarpX%20Next-GTA%20VI%20Recomp%20Launcher-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=0e7490" alt="LarpX Next"/>
 </a>
 <a href="https://sunsetcomp.github.io/LarpX/">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%A2%D0%90%D0%A2%D0%98%D0%A1%D0%A2%D0%98%D0%9A%D0%90-%D0%A0%D0%95%D0%9F%D0%9E%D0%97%D0%98%D0%A2%D0%9E%D0%A0%D0%98%D0%AF-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490" alt="Статистика"/>
+  <img src="https://img.shields.io/badge/REPO-STATS-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490" alt="Repository statistics"/>
 </a>
 <a href="https://github.com/sunsetcomp/LarpX/releases">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC-%D0%9B%D0%90%D0%A3%D0%9D%D0%A7%D0%95%D0%A0-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed" alt="Скачать"/>
+  <img src="https://img.shields.io/badge/DOWNLOAD-LAUNCHER-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed" alt="Download"/>
 </a>
 <a href="https://t.me/larpxcommunity">
-  <img src="https://img.shields.io/badge/TELEGRAM-%D0%9A%D0%90%D0%9D%D0%90%D0%9B-06b6d4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0e7490" alt="Telegram"/>
+  <img src="https://img.shields.io/badge/TELEGRAM-CHANNEL-06b6d4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0e7490" alt="Telegram"/>
 </a>
 
 </div>
 
 ---
 
-## Привет, я Sunset 👋
+## Hi, I'm Sunset 👋
 
-Независимый разработчик из России. Делаю полезные Windows-инструменты, лаунчеры и утилиты для производительности. Люблю аккуратные интерфейсы, нативные технологии и решения, которые реально работают.
+Independent developer from Germany. I build useful Windows tools, launchers, and performance utilities. I love clean interfaces, native technologies, and solutions that actually work.
 
-- 🔭 Сейчас развиваю **LarpX Next** — современный лаунчер для GTA VI Recomp
-- ⚙️ Пишу на **Rust**, **TypeScript** и немного на всём, что помогает делу
-- 🎯 Фокус: производительность, удобство, стабильность и автоматизация
-- 💬 Открыт к идеям и баг-репортам в issues
+- 🔭 Currently building **LarpX Next** — a modern launcher for GTA VI Recomp
+- ⚙️ Writing in **Rust**, **TypeScript**, and a bit of everything else that gets the job done
+- 🎯 Focus: performance, usability, stability, and automation
+- 💬 Open to ideas and bug reports in issues
 
-## Технологии
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
@@ -48,7 +48,7 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
 </p>
 
-## Статистика GitHub
+## GitHub Stats
 
 <div align="center">
 
@@ -59,52 +59,52 @@
 
 </div>
 
-## Избранный проект — LarpX Next
+## Featured Project — LarpX Next
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/GTA%20VI%20Recomp-LAUNCHER-22c55e?style=for-the-badge&logo=rockstargames&logoColor=white&labelColor=0e7490" alt="GTA VI Recomp Launcher"/>
 
 <a href="https://github.com/sunsetcomp/LarpX/releases">
-  <img src="https://img.shields.io/github/downloads/sunsetcomp/LarpX/total?style=for-the-badge&logo=github&logoColor=white&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=2ea44f" alt="Downloads"/>
+  <img src="https://img.shields.io/github/downloads/sunsetcomp/LarpX/total?style=for-the-badge&logo=github&logoColor=white&label=DOWNLOADS&color=2ea44f" alt="Downloads"/>
 </a>
 <a href="https://github.com/sunsetcomp/LarpX/stargazers">
-  <img src="https://img.shields.io/github/stars/sunsetcomp/LarpX?style=for-the-badge&logo=github&logoColor=white&label=%D0%97%D0%92%D0%95%D0%97%D0%94%D0%AB&color=facc15" alt="Stars"/>
+  <img src="https://img.shields.io/github/stars/sunsetcomp/LarpX?style=for-the-badge&logo=github&logoColor=white&label=STARS&color=facc15" alt="Stars"/>
 </a>
 <a href="https://github.com/sunsetcomp/LarpX/releases/latest">
-  <img src="https://img.shields.io/github/v/release/sunsetcomp/LarpX?style=for-the-badge&logo=github&logoColor=white&label=%D0%92%D0%95%D0%A0%D0%A1%D0%98%D0%AF&color=3b82f6" alt="Latest release"/>
+  <img src="https://img.shields.io/github/v/release/sunsetcomp/LarpX?style=for-the-badge&logo=github&logoColor=white&label=VERSION&color=3b82f6" alt="Latest release"/>
 </a>
 <a href="https://sunsetcomp.github.io/LarpX/">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%A2%D0%90%D0%A2%D0%98%D0%A1%D0%A2%D0%98%D0%9A%D0%90-%D0%A0%D0%95%D0%9F%D0%9E%D0%97%D0%98%D0%A2%D0%9E%D0%A0%D0%98%D0%AF-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490" alt="Статистика"/>
+  <img src="https://img.shields.io/badge/REPO-STATS-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490" alt="Repository statistics"/>
 </a>
 
-[![Скачать лаунчер](https://img.shields.io/badge/%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC-%D0%9B%D0%90%D0%A3%D0%9D%D0%A7%D0%95%D0%A0-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed)](https://github.com/sunsetcomp/LarpX/releases)
-[![Релизы и исходники](https://img.shields.io/badge/%D0%A0%D0%95%D0%9B%D0%98%D0%97%D0%AB-%D0%98%20%D0%98%D0%A1%D0%A5%D0%9E%D0%94%D0%9D%D0%98%D0%9A%D0%98-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=1e3a8a)](https://github.com/sunsetcomp/LarpX/releases)
-[![Сайт статистики](https://img.shields.io/badge/%D0%9E%D0%A2%D0%9A%D0%A0%D0%AB%D0%A2%D0%AC-%D0%A1%D0%90%D0%99%D0%A2-ec4899?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed)](https://sunsetcomp.github.io/LarpX/)
+[![Download launcher](https://img.shields.io/badge/DOWNLOAD-LAUNCHER-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed)](https://github.com/sunsetcomp/LarpX/releases)
+[![Releases and source](https://img.shields.io/badge/RELEASES-SOURCE-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=1e3a8a)](https://github.com/sunsetcomp/LarpX/releases)
+[![Statistics website](https://img.shields.io/badge/OPEN-WEBSITE-ec4899?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed)](https://sunsetcomp.github.io/LarpX/)
 
 </div>
 
-**LarpX Next** — полностью переписанный лаунчер на **Rust + Tauri 2 + TypeScript**: запуск раннеров и игры, ИИ-помощник, общий онлайн-чат, твики с бэкапом, игровой оверлей, профили настроек, автообновление и мониторинг репозитория.
+**LarpX Next** is a fully rewritten launcher built with **Rust + Tauri 2 + TypeScript**: runner and game launching, AI assistant, global online chat, tweaks with backup, in-game overlay, settings profiles, auto-updates, and repository monitoring.
 
-- 🚀 **Скачать:** [последний релиз](https://github.com/sunsetcomp/LarpX/releases)
-- 📊 **Мониторинг:** [sunsetcomp.github.io/LarpX](https://sunsetcomp.github.io/LarpX/)
-- 📖 **Архитектура:** [ARCHITECTURE.md](https://github.com/sunsetcomp/LarpX/blob/main/ARCHITECTURE.md)
+- 🚀 **Download:** [latest release](https://github.com/sunsetcomp/LarpX/releases)
+- 📊 **Monitoring:** [sunsetcomp.github.io/LarpX](https://sunsetcomp.github.io/LarpX/)
+- 📖 **Architecture:** [ARCHITECTURE.md](https://github.com/sunsetcomp/LarpX/blob/main/ARCHITECTURE.md)
 
-## Опыт и интересы
+## Experience & Interests
 
 ```text
 Windows desktop tools      Rust • Tauri 2 • WebView2
-ИИ-интеграции              AnyModel • локальные и облачные модели
-Игровые лаунчеры           GTA VI Recomp • раннеры • оверлеи
-Инфраструктура             GitHub Actions • CI • автоматизация релизов
+AI integrations            AnyModel • local and cloud models
+Game launchers             GTA VI Recomp • runners • overlays
+Infrastructure             GitHub Actions • CI • release automation
 ```
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/TELEGRAM-%D0%9A%D0%90%D0%9D%D0%90%D0%9B-06b6d4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0e7490)](https://t.me/larpxcommunity)
-[![💬 ОБСУЖДЕНИЯ](https://img.shields.io/badge/%D0%9E%D0%91%D0%A1%D0%A3%D0%96%D0%94%D0%95%D0%9D%D0%98%D0%AF-%D0%A1%D0%9E%D0%9E%D0%91%D0%A9%D0%95%D0%A1%D0%A2%D0%92%D0%9E-fb7185?style=for-the-badge&logo=githubdiscussions&logoColor=white&labelColor=9f1239)](https://github.com/sunsetcomp/LarpX/discussions)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-CHANNEL-06b6d4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0e7490)](https://t.me/larpxcommunity)
+[![💬 DISCUSSIONS](https://img.shields.io/badge/DISCUSSIONS-COMMUNITY-fb7185?style=for-the-badge&logo=githubdiscussions&logoColor=white&labelColor=9f1239)](https://github.com/sunsetcomp/LarpX/discussions)
 [![GitHub](https://img.shields.io/badge/GitHub-sunsetcomp-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sunsetcomp)
-[![Статистика](https://img.shields.io/badge/%D0%A1%D0%A2%D0%90%D0%A2%D0%98%D0%A1%D0%A2%D0%98%D0%9A%D0%90-%D0%A0%D0%95%D0%9F%D0%9E%D0%97%D0%98%D0%A2%D0%9E%D0%A0%D0%98%D0%AF-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490)](https://sunsetcomp.github.io/LarpX/)
+[![Repository statistics](https://img.shields.io/badge/REPO-STATS-22c55e?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0e7490)](https://sunsetcomp.github.io/LarpX/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f43f5e,35:a855f7,70:6366f1,100:22d3ee&height=120&section=footer" width="100%" alt="footer"/>
 
