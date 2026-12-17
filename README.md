@@ -8,6 +8,9 @@
 
 <p><b>Independent developer from Germany.</b> I build fast native Windows tools, launchers and performance utilities — with clean interfaces, solid engineering and zero bloat.</p>
 
+<a href="https://sunsetcomp.github.io/">
+  <img src="https://img.shields.io/badge/ENTER-Sunset%20City-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed" alt="Enter Sunset City — GitHub profile mirror"/>
+</a>
 <a href="https://github.com/sunsetcomp/LarpX/releases/latest">
   <img src="https://img.shields.io/badge/DOWNLOAD-LarpX%20Next-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed" alt="Download LarpX Next"/>
 </a>
@@ -24,6 +27,21 @@
 </div>
 
 ---
+
+## 🌆 GitHub City — Sunset City
+
+My GitHub profile turned into a neon city you can drive through. Every contribution raised a building on the skyline — profile stats, contribution heatmap, repositories and LarpX Next are all there.
+
+<div align="center">
+
+<a href="https://sunsetcomp.github.io/">
+  <img src="https://img.shields.io/badge/ENTER-Sunset%20City-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed" alt="Enter Sunset City"/>
+</a>
+<a href="https://www.gitgta.com/sunsetcomp">
+  <img src="https://img.shields.io/badge/OPEN-GitGTA%20City-fb7185?style=for-the-badge&logoColor=white&labelColor=9f1239" alt="GitGTA city"/>
+</a>
+
+</div>
 
 ## Hi, I'm Sunset
 
