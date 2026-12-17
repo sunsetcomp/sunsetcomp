@@ -90,6 +90,11 @@ Independent developer from Germany. I build useful Windows tools, launchers, and
 - 📊 **Monitoring:** [sunsetcomp.github.io/LarpX](https://sunsetcomp.github.io/LarpX/)
 - 📖 **Architecture:** [ARCHITECTURE.md](https://github.com/sunsetcomp/LarpX/blob/main/ARCHITECTURE.md)
 
+## Contributors
+- **sunsetcomp** — creator and maintainer
+- **Claude (Anthropic)** — AI development assistant
+- **DeepSeek** — AI development assistant
+
 ## Experience & Interests
 
 ```text
