@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/ENTER-Sunset%20City-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed" alt="Enter Sunset City — GitHub profile mirror"/>
 </a>
 <a href="https://sunsetcomp.github.io/showcase/">
-  <img src="https://img.shields.io/badge/SHOWCASE-Portfolio%20%26%2012%20languages-ff5a3c?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=12131a" alt="Open Sunset Showcase portfolio"/>
+  <img src="https://img.shields.io/badge/SHOWCASE-Portfolio%20%26%2013%20languages-ff5a3c?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=12131a" alt="Open Sunset Showcase portfolio"/>
 </a>
 <a href="https://github.com/sunsetcomp/LarpX/releases/latest">
   <img src="https://img.shields.io/badge/DOWNLOAD-LarpX%20Next-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed" alt="Download LarpX Next"/>
@@ -50,7 +50,7 @@ My GitHub profile turned into a neon city you can drive through. Every contribut
 
 ## 🎨 Sunset Showcase — Portfolio & Polyglot Lab
 
-My second website is a full **works showcase**: LarpX Next, 12 language mini-projects, Sunset City and the LarpX live dashboard — all with filters, screenshots, live GitHub stats and light/dark themes.
+My second website is a full **works showcase**: LarpX Next, 13 language mini-projects, Sunset City and the LarpX live dashboard — all with filters, screenshots, live GitHub stats and light/dark themes.
 
 <div align="center">
 
@@ -64,7 +64,7 @@ My second website is a full **works showcase**: LarpX Next, 12 language mini-pro
   <img src="https://img.shields.io/badge/🌐%20OPEN-Sunset%20Showcase-FF5A3C?style=for-the-badge&labelColor=12131A" alt="Open Sunset Showcase"/>
 </a>
 <a href="https://github.com/sunsetcomp?tab=repositories&q=lang-&type=&language=&sort=">
-  <img src="https://img.shields.io/badge/🧩%20EXPLORE-12%20language%20projects-3157FF?style=for-the-badge&labelColor=12131A" alt="12 language projects"/>
+  <img src="https://img.shields.io/badge/🧩%20EXPLORE-13%20language%20projects-3157FF?style=for-the-badge&labelColor=12131A" alt="13 language projects"/>
 </a>
 <a href="https://github.com/sunsetcomp/sunsetcomp.github.io/tree/main/showcase">
   <img src="https://img.shields.io/badge/⭐%20SOURCE-Showcase%20website-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=12131A" alt="Showcase website source"/>
@@ -72,7 +72,7 @@ My second website is a full **works showcase**: LarpX Next, 12 language mini-pro
 
 </div>
 
-### 🧩 12 Languages · One Toolkit
+### 🧩 13 Languages · One Toolkit
 
 Every language has its own repository with a custom banner, README, MIT license and the same tiny zero-dependency CLI — `hello`, `fib`, `primes` — so the code is easy to read and compare.
 
@@ -90,6 +90,7 @@ Every language has its own repository with a custom banner, README, MIT license 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/sunsetcomp/lang-typescript)
 [![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://github.com/sunsetcomp/lang-lua)
 [![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black)](https://github.com/sunsetcomp/lang-zig)
+[![COBOL](https://img.shields.io/badge/COBOL-005CA5?style=for-the-badge&logo=ibm&logoColor=white)](https://github.com/sunsetcomp/lang-cobol)
 
 </div>
 
