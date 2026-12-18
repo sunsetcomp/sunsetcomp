@@ -55,7 +55,7 @@ My second website is a full **works showcase**: LarpX Next, 12 language mini-pro
 <div align="center">
 
 <a href="https://sunsetcomp.github.io/showcase/">
-  <img src="https://raw.githubusercontent.com/sunsetcomp/showcase/main/banner.png" width="100%" alt="Sunset Showcase — portfolio and polyglot lab banner"/>
+  <img src="https://raw.githubusercontent.com/sunsetcomp/sunsetcomp.github.io/main/showcase/banner.png" width="100%" alt="Sunset Showcase — portfolio and polyglot lab banner"/>
 </a>
 
 <br/><br/>
@@ -66,7 +66,7 @@ My second website is a full **works showcase**: LarpX Next, 12 language mini-pro
 <a href="https://github.com/sunsetcomp?tab=repositories&q=lang-&type=&language=&sort=">
   <img src="https://img.shields.io/badge/🧩%20EXPLORE-12%20language%20projects-3157FF?style=for-the-badge&labelColor=12131A" alt="12 language projects"/>
 </a>
-<a href="https://github.com/sunsetcomp/showcase">
+<a href="https://github.com/sunsetcomp/sunsetcomp.github.io/tree/main/showcase">
   <img src="https://img.shields.io/badge/⭐%20SOURCE-Showcase%20website-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=12131A" alt="Showcase website source"/>
 </a>
 
@@ -99,7 +99,7 @@ Every language has its own repository with a custom banner, README, MIT license 
 | --- | --- | --- |
 | **LarpX Next** | Native launcher for GTA VI Recomp — Rust, Tauri 2, TypeScript, AI assistant, chat, overlay, tweaks | [Source](https://github.com/sunsetcomp/LarpX) · [Live stats](https://sunsetcomp.github.io/LarpX/) · [Download](https://github.com/sunsetcomp/LarpX/releases/latest) |
 | **Sunset City** | Interactive neon city GitHub profile with drive-through skyline and contribution buildings | [Open](https://sunsetcomp.github.io/) · [Source](https://github.com/sunsetcomp/sunsetcomp.github.io) |
-| **Sunset Showcase** | Portfolio website with filters, language cards, banners and live GitHub stats | [Open](https://sunsetcomp.github.io/showcase/) · [Source](https://github.com/sunsetcomp/showcase) |
+| **Sunset Showcase** | Portfolio website with filters, language cards, banners and live GitHub stats | [Open](https://sunsetcomp.github.io/showcase/) · [Source](https://github.com/sunsetcomp/sunsetcomp.github.io/tree/main/showcase) |
 
 ## Hi, I'm Sunset
 
