@@ -11,6 +11,9 @@
 <a href="https://sunsetcomp.github.io/">
   <img src="https://img.shields.io/badge/ENTER-Sunset%20City-ff2e88?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=7c3aed" alt="Enter Sunset City — GitHub profile mirror"/>
 </a>
+<a href="https://sunsetcomp.github.io/showcase/">
+  <img src="https://img.shields.io/badge/SHOWCASE-Portfolio%20%26%2012%20languages-ff5a3c?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=12131a" alt="Open Sunset Showcase portfolio"/>
+</a>
 <a href="https://github.com/sunsetcomp/LarpX/releases/latest">
   <img src="https://img.shields.io/badge/DOWNLOAD-LarpX%20Next-f97316?style=for-the-badge&logo=windows&logoColor=white&labelColor=7c3aed" alt="Download LarpX Next"/>
 </a>
@@ -42,6 +45,61 @@ My GitHub profile turned into a neon city you can drive through. Every contribut
 </a>
 
 </div>
+
+---
+
+## 🎨 Sunset Showcase — Portfolio & Polyglot Lab
+
+My second website is a full **works showcase**: LarpX Next, 12 language mini-projects, Sunset City and the LarpX live dashboard — all with filters, screenshots, live GitHub stats and light/dark themes.
+
+<div align="center">
+
+<a href="https://sunsetcomp.github.io/showcase/">
+  <img src="https://raw.githubusercontent.com/sunsetcomp/showcase/main/banner.png" width="100%" alt="Sunset Showcase — portfolio and polyglot lab banner"/>
+</a>
+
+<br/><br/>
+
+<a href="https://sunsetcomp.github.io/showcase/">
+  <img src="https://img.shields.io/badge/🌐%20OPEN-Sunset%20Showcase-FF5A3C?style=for-the-badge&labelColor=12131A" alt="Open Sunset Showcase"/>
+</a>
+<a href="https://github.com/sunsetcomp?tab=repositories&q=lang-&type=&language=&sort=">
+  <img src="https://img.shields.io/badge/🧩%20EXPLORE-12%20language%20projects-3157FF?style=for-the-badge&labelColor=12131A" alt="12 language projects"/>
+</a>
+<a href="https://github.com/sunsetcomp/showcase">
+  <img src="https://img.shields.io/badge/⭐%20SOURCE-Showcase%20website-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=12131A" alt="Showcase website source"/>
+</a>
+
+</div>
+
+### 🧩 12 Languages · One Toolkit
+
+Every language has its own repository with a custom banner, README, MIT license and the same tiny zero-dependency CLI — `hello`, `fib`, `primes` — so the code is easy to read and compare.
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/sunsetcomp/lang-python)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://github.com/sunsetcomp/lang-go)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/sunsetcomp/lang-cpp)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/sunsetcomp/lang-rust)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/sunsetcomp/lang-javascript)
+[![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/sunsetcomp/lang-swift)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/sunsetcomp/lang-java)
+[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/sunsetcomp/lang-kotlin)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/sunsetcomp/lang-php)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/sunsetcomp/lang-typescript)
+[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://github.com/sunsetcomp/lang-lua)
+[![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black)](https://github.com/sunsetcomp/lang-zig)
+
+</div>
+
+### 🗂 More Works
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **LarpX Next** | Native launcher for GTA VI Recomp — Rust, Tauri 2, TypeScript, AI assistant, chat, overlay, tweaks | [Source](https://github.com/sunsetcomp/LarpX) · [Live stats](https://sunsetcomp.github.io/LarpX/) · [Download](https://github.com/sunsetcomp/LarpX/releases/latest) |
+| **Sunset City** | Interactive neon city GitHub profile with drive-through skyline and contribution buildings | [Open](https://sunsetcomp.github.io/) · [Source](https://github.com/sunsetcomp/sunsetcomp.github.io) |
+| **Sunset Showcase** | Portfolio website with filters, language cards, banners and live GitHub stats | [Open](https://sunsetcomp.github.io/showcase/) · [Source](https://github.com/sunsetcomp/showcase) |
 
 ## Hi, I'm Sunset
 
